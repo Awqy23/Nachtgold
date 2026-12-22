@@ -130,10 +130,10 @@ export default function GamePage() {
       <div className="subtitle"><i/>{c.episode}<i/></div>
       <p className="lead">{c.lead}</p>
       <div className="buttons">
-       <button className="primary" onClick={download}><Windows/>{downloading?percent+" %":c.download}</button>
+       <a className="primary" href="/play.html"><Play size={17} fill="currentColor"/>{{de:"Im Browser spielen",en:"Play in browser",it:"Gioca nel browser"}[language]}</a>
        <button className="secondary" onClick={()=>setPanel("trailer")}><Play size={18} fill="currentColor"/>{c.trailer}</button>
       </div>
-      <div className="specs"><span>Windows x64</span><em/>40 MB<em/>v0.4.0</div>
+      <div className="specs"><button className="winlink" onClick={download}><Windows/>{downloading?percent+" %":c.download} · Windows x64</button><em/>40 MB<em/>v0.4.0</div>
     </div>
    </div>
    <section id="gallery" className="wrap gallery">

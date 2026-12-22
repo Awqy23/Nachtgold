@@ -165,3 +165,5 @@ progress{accent-color:var(--gold);flex:1;height:.7rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after{transition:none!important}}
 .reveal{margin:1rem 0 0 1rem;font-size:.95rem;text-decoration:underline;text-underline-offset:.2em;color:var(--gold)}
 .dialogbody textarea{display:block;width:100%;margin-top:1rem;color:#ddd9ce;font: .9rem/1.5 DM,monospace;background:var(--bg);border:1px solid #d5bd9466;padding:.6rem;resize:vertical;overflow-wrap:anywhere}
+.winlink{display:flex;align-items:center;gap:9px;color:#edc583}.winlink svg{width:14px}.winlink:hover{text-decoration:underline}
+@media(max-width:550px){.hero .specs{flex-wrap:wrap;font-size:.78rem;gap:.45rem}}

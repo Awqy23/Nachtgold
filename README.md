@@ -2,11 +2,11 @@
 
 Tannbruch, 2003. Baue Erz ab, fertige Schmuck an und finde heraus, wer nachts vor deiner Kassa steht.
 
-[Windows-Download, Trailer und Spielbilder](https://nightgold-tannbruch.damianmischitz12.chatgpt.site/)
+[Direkt im Browser spielen](https://nightgold-tannbruch.damianmischitz12.chatgpt.site/play.html) · [Windows-Download, Trailer und Spielbilder](https://nightgold-tannbruch.damianmischitz12.chatgpt.site/)
 
 ## Spielen
 
-Hol dir pro PC einen eigenen kostenlosen Download. Entpacke das ZIP vollständig. Lass `Nightgold.pass` neben `Nightgold.exe` und bestätige den ersten Start im Browser des Downloads. Danach kannst du offline spielen.
+Die Webversion läuft mit WebGL 2, Maus und Tastatur. Der Spielstand gehört zum jeweiligen Browser. Für die Windows-Version gilt Folgendes. Hol dir pro PC einen eigenen kostenlosen Download. Entpacke das ZIP vollständig. Lass `Nightgold.pass` neben `Nightgold.exe` und bestätige den ersten Start im Browser des Downloads. Danach kannst du offline spielen.
 
 ## Dieses Repository
 

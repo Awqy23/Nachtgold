@@ -10,7 +10,12 @@ if (location.hash.startsWith("#activate=")) {
   createRoot(document.getElementById("root")!).render(
     <div onClickCapture={e=>{
       const target = e.target as HTMLElement;
-      if (target.closest(".buttons .primary, .intro .primary")) {
+      if (target.closest(".buttons a")) {
+        e.preventDefault();
+        location.assign(host+"play.html");
+        return;
+      }
+      if (target.closest(".winlink, .intro .primary")) {
         e.preventDefault();
         e.stopPropagation();
         location.assign(host);
