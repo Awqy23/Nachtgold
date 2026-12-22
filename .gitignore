@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env*
+.dev.vars*
+public/*
+!public/favicon.svg
+*.pass
+*.receipt
+*.key
+*.pem
+*.zip
+*.exe
+*.pck
+*.bin
