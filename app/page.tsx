@@ -4,8 +4,10 @@ import { Check, ChevronDown, Copy, Expand, Globe2, Grid2X2, Link2, Menu, Play, P
 import {lang, type Language} from "./copy";
 import {bundle, exchange} from "../lib/download";
 
-const pics=["queue.jpg","mine.jpg","camera.jpg","luxury.jpg","watch.jpg","scan.jpg","build.webp","ghost.jpg"];
-const name="Nightgold_0.4_Win64.zip";
+import {version, downloadSize} from "../lib/release";
+
+const pics=["cast.jpg","mine.jpg","camera.jpg","luxury.jpg","watch.jpg","scan.jpg","build.webp","blindspot.jpg"];
+const name=`Nightgold_${version}_Win64.zip`;
 type Panel="activation"|"trailer"|"download"|"picture"|null;
 
 function Gem() {
@@ -133,7 +135,7 @@ export default function GamePage() {
        <a className="primary" href="/play.html"><Play size={17} fill="currentColor"/>{{de:"Im Browser spielen",en:"Play in browser",it:"Gioca nel browser"}[language]}</a>
        <button className="secondary" onClick={()=>setPanel("trailer")}><Play size={18} fill="currentColor"/>{c.trailer}</button>
       </div>
-      <div className="specs"><button className="winlink" onClick={download}><Windows/>{downloading?percent+" %":c.download} · Windows x64</button><em/>40 MB<em/>v0.4.0</div>
+      <div className="specs"><button className="winlink" onClick={download}><Windows/>{downloading?percent+" %":c.download} · Windows x64</button><em/>{downloadSize}<em/>v{version}</div>
     </div>
    </div>
    <section id="gallery" className="wrap gallery">
@@ -158,7 +160,7 @@ export default function GamePage() {
   <dialog ref={dlg} onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===dlg.current)close()}} aria-label={panel==="trailer"?"Trailer":panel==="picture"?c.shots[index]:panel==="activation"?c.activate:c.download} className={panel==="trailer"||panel==="picture"?"media":"window"}>
    {panel&&<div className="inside">
     <button className="close" onClick={close} aria-label={c.close}><X size={21}/></button>
-    {panel==="trailer"&&<video controls autoPlay playsInline poster="/shop.webp" src="/nightgold.mp4" aria-label="Gameplay trailer"/>}
+    {panel==="trailer"&&<video controls autoPlay playsInline poster="/shop.webp" src={`/nightgold.mp4?v=${version}`} aria-label="Gameplay trailer"/>}
     {panel==="picture"&&<><img className="full" src={"/"+pics[index]} alt={c.shots[index]}/><div className="caption">{c.shots[index]}</div>
       <div className="thumbs">{pics.map((src,i)=><button key={src} onClick={()=>setIndex(i)} aria-pressed={i===index}><img src={"/"+src} alt={c.shots[i]}/></button>)}</div></>}
     {panel==="download"&&<div className="dialogbody" aria-live="polite">
@@ -166,7 +168,7 @@ export default function GamePage() {
        <h2>{error?c.download:file?c.ready:c.preparing}</h2>
        {!file&&!error&&<div className="progress"><progress max="100" value={percent}/><span>{percent}%</span></div>}
        {error?<><p>{c.failed}</p><button className="primary" onClick={download}>{c.retry}</button></>:<>
-        <p className="specs">{c.freeText}</p><ol>{c.steps.map(s=><li key={s}>{s}</li>)}</ol>
+        <p className="specs">{c.freeText} · {downloadSize}</p><ol>{c.steps.map(s=><li key={s}>{s}</li>)}</ol>
         {file&&<a href={file} download={name} className="primary"><Windows/>{c.again}</a>}
        </>}
     </div>}

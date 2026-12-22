@@ -3,7 +3,7 @@ import {createRoot} from "react-dom/client";
 import GamePage from "./app/page";
 import "./app/globals.css";
 
-const host = "https://nightgold-tannbruch.damianmischitz12.chatgpt.site/";
+const host = "https://nightgold-tannbruch.officialaway.chatgpt.site/";
 if (location.hash.startsWith("#activate=")) {
   location.replace(host + location.hash);
 } else {
