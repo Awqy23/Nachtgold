@@ -3,6 +3,8 @@ import "./globals.css";
 
 const url = "https://nightgold-tannbruch.officialaway.chatgpt.site";
 export const metadata: Metadata = {
+  authors: [{name:"Diamond Productions"}],
+  creator: "Diamond Productions",
   metadataBase: new URL(url),
   title: "NACHTGOLD – Hinter dir | Gratis im Browser und für Windows",
   description: "Verkaufe nachts Schmuck in Tannbruch und entlarve Monster. Manche verraten sich erst, wenn du hinter ihnen stehst. Jetzt im Browser spielen.",

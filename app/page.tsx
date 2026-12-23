@@ -156,7 +156,7 @@ export default function GamePage() {
     </div>
    </section>
   </main>
-  <footer><div className="wrap foot">{logo}<span>{c.warning}</span>{share}</div></footer>
+  <footer><div className="wrap foot">{logo}<span><strong style={{color:"var(--gold)",fontWeight:500}}>© 2026 Diamond Productions</strong> · <a href="/release-sha256.txt" target="_blank" rel="noopener">{{de:"Prüfsummen",en:"Checksums",it:"Somme di controllo"}[language]}</a><br/>{c.warning}</span>{share}</div></footer>
   <dialog ref={dlg} onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===dlg.current)close()}} aria-label={panel==="trailer"?"Trailer":panel==="picture"?c.shots[index]:panel==="activation"?c.activate:c.download} className={panel==="trailer"||panel==="picture"?"media":"window"}>
    {panel&&<div className="inside">
     <button className="close" onClick={close} aria-label={c.close}><X size={21}/></button>

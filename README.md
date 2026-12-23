@@ -4,7 +4,9 @@ Tannbruch, 2003. Baue Erz ab, fertige Schmuck an und finde heraus, wer nachts vo
 
 [Direkt im Browser spielen](https://nightgold-tannbruch.officialaway.chatgpt.site/play.html) · [Windows-Download, Trailer und Spielbilder](https://nightgold-tannbruch.officialaway.chatgpt.site/)
 
-## Version 0.5.1
+## Version 0.5.2
+
+© 2026 Diamond Productions. Gameplay-Videos und Streams sind willkommen. Für die Weitergabe bitte die offizielle Website verlinken. Die veröffentlichten Prüfsummen beziehen sich auf die entpackte EXE und die Webdateien.
 
 In der neuen Schicht begegnest du 20 zusätzlichen Gästen, darunter Tim Pixel und Raven. Alle 64 Figuren können Kunden oder Monster sein. Geh vor dem Scannen hinter den Gast und beobachte Nacken und Rücken für zwei bis drei Sekunden. Es gibt acht neue Reaktionen. C öffnet die Kameras, die rechte Maustaste zoomt.
 
@@ -14,7 +16,7 @@ Die Webversion läuft mit WebGL 2, Maus und Tastatur. Der Spielstand gehört zum
 
 ## Dieses Repository
 
-Hier liegt der Webcode zur Version 0.5.1. Die öffentliche Seite läuft mit einem Worker und einer D1-Datenbank für die einmalige Freischaltung. Die Spielmedien, die Windows-Dateien, der private Signierschlüssel und das Godot-Projekt werden getrennt verwaltet.
+Hier liegt der Webcode zur Version 0.5.2. Die öffentliche Seite läuft mit einem Worker und einer D1-Datenbank für die einmalige Freischaltung. Die Spielmedien, die Windows-Dateien, der private Signierschlüssel und das Godot-Projekt werden getrennt verwaltet.
 
 Für die Weitergabe in Discord bitte den Link zur Downloadseite verwenden.
 
