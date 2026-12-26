@@ -1,6 +1,6 @@
 export const lang = {
   de: {
-    brand:"NACHTGOLD", episode:"Hinter dir", gallery:"Spielbilder", help:"Spielhilfe",
+    brand:"NACHTGOLD", episode:"Sturmnacht", gallery:"Spielbilder", help:"Spielhilfe",
     trailer:"Trailer ansehen", share:"Link teilen", copied:"Kopiert", download:"Kostenlos laden",
     lead:"Verdiene eine Million Euro, um deine Schwester zu retten. Schürfe Gold und verkaufe Schmuck. Die Kamera zeigt einen normalen Kunden. Warum schaut er dich noch an, wenn du hinter ihm stehst?",
     meta:"Einzelspieler", free:"Gratis im Browser und für Windows", language:"Sprache",
@@ -12,7 +12,7 @@ export const lang = {
       ["Wie starte ich das Spiel?","Mit „Im Browser spielen“ startest du direkt auf einem PC mit WebGL 2, Maus und Tastatur. Für die Windows-Version lade das ZIP herunter. Wähle per Rechtsklick „Alle extrahieren“ und öffne Nightgold.exe im entpackten Ordner. Nightgold.pass muss danebenliegen. Bestätige den ersten Start im Browser des Downloads. Danach kannst du offline spielen."],
       ["Wie komme ich an mein erstes Gold?","Folge draußen dem Schild GOLD MINE. Mit F nimmst du die Fackel und mit G stellst du sie ab. Wähle die Spitzhacke und halte E am Erz. Zurück im Laden schmilzt du das Erz und setzt an der Werkbank den Schmuck zusammen."],
       ["Was mache ich an der Kassa?","Lege gewogenen Schmuck samt Preis in die Vitrine und drehe das Schild an der Tür auf OPEN. C öffnet die Kameras. Geh vor dem Scannen auch hinter den Gast und beobachte ihn kurz. Einmal E an der Kassa scannt das gewünschte Stück. Gib Rückgeld oder bestätige die Kartenzahlung."],
-      ["Was ist neu in 0.5?","20 neue Gäste bringen eigene Outfits und Sprüche mit. Darunter sind Tim Pixel mit seinem Headset und Raven mit dem violetten Pony. Alle 64 Gäste können Mensch oder Monster sein. Acht neue Hinweise entdeckst du von hinten. Bleib vor dem Scannen zwei bis drei Sekunden stehen und achte auf Nacken und Rücken."],
+      ["Was ist neu in 0.5.3?","Vier seltene Gäste erweitern die Besetzung auf 68. Vico gibt bei korrekter Abrechnung Trinkgeld. Beobachte Gesichter und Hände vor dem Scannen ein paar Sekunden mit der rechten Maustaste. Bei Gewitter lohnt sich auch ein Blick zum Schaufenster. Tief in der Mine kannst du schwarze Diamanten finden."],
       ["Kann ich das Spiel weitergeben?","Teile den Link zu dieser Seite. Jeder PC bekommt seinen eigenen kostenlosen Download. Eine aktivierte Kopie ist an diesen PC gebunden. Falls dein Standardbrowser abweicht, kopiere den Link aus dem Spiel in den Browser des Downloads."],
       ["Was wird bei der Aktivierung gespeichert?","Der Browser speichert lokal einen Zufallswert. Der Dienst speichert dessen Prüfsumme, eine Download-Kennung, den Ausgabezeitpunkt und beim Aktivieren einen pro Download erzeugten Geräteprüfwert mit Freischaltcode. Die ursprüngliche Gerätekennung bleibt auf deinem PC. Zum Spielen ist kein Konto nötig."]
     ],
@@ -26,7 +26,7 @@ export const lang = {
     used:"Dieser Download gehört schon zu einem anderen PC. Lade das Spiel auf diesem PC erneut kostenlos herunter.",error:"Die Freischaltung ist gerade nicht erreichbar. Bitte versuche es erneut."
   },
   en: {
-    brand:"NIGHTGOLD", episode:"Behind You", gallery:"Screenshots", help:"How to play",
+    brand:"NIGHTGOLD", episode:"Storm Night", gallery:"Screenshots", help:"How to play",
     trailer:"Watch trailer", share:"Share link", copied:"Copied", download:"Download free",
     lead:"Earn a million euros to save your sister. Mine gold and sell jewellery. Your customer looks normal on camera. So why is he still looking at you when you stand behind him?",
     meta:"Single player", free:"Free in your browser and on Windows", language:"Language",
@@ -38,7 +38,7 @@ export const lang = {
       ["How do I start?","Select “Play in browser” on a computer with WebGL 2, a mouse and keyboard. For the Windows version, download the ZIP. Right-click the ZIP, select Extract All and open Nightgold.exe in the extracted folder. Keep Nightgold.pass next to it. Confirm the first launch in your download browser. You can then play offline."],
       ["How do I find gold?","Follow the GOLD MINE sign. Press F for your torch and G to place it. Equip your pickaxe and hold E at a vein. Back in the shop, smelt the ore and assemble your jewellery at the workbench."],
       ["How do I make a sale?","Weigh your piece, put it on display, set a price and flip the sign to OPEN. Press C for cameras. Before scanning, step behind the customer and watch for a moment. Press E at the till to scan the requested piece, then give change or enter the card amount."],
-      ["What’s new in 0.5?","Meet 20 new customers with unique outfits and lines, including Tim Pixel in his headset and Raven with a purple fringe. Any of the 64 visitors can be human or a monster. Eight new tells appear from behind. Before scanning, watch the customer’s neck and back for two or three seconds."],
+      ["What’s new in 0.5.3?","Four rare visitors bring the cast to 68. Vico tips when you get the bill right. Hold the right mouse button to study faces and hands for a few seconds before you scan. Watch the shop window on stormy nights. Black diamonds can turn up deep in the mine."],
       ["Can I share the game?","Share this page. Each PC needs its own free download. A copy is tied to one PC. If your default browser is different, copy the link from the game into your download browser."],
       ["What does activation store?","Your browser keeps a random value locally. The service stores its hash, a download ID, the time of issue and, upon activation, a per-download device hash and activation code. The original device identifier stays on your PC. No account needed."]
     ],
@@ -52,7 +52,7 @@ export const lang = {
     used:"This download belongs to another PC. Get a fresh free download on this PC.",error:"Activation is unavailable right now. Please try again."
   },
   it: {
-    brand:"ORO NOTTURNO",episode:"Alle tue spalle",gallery:"Immagini",help:"Guida",
+    brand:"ORO NOTTURNO",episode:"Notte di tempesta",gallery:"Immagini",help:"Guida",
     trailer:"Guarda il trailer",share:"Condividi",copied:"Copiato",download:"Scarica gratis",
     lead:"Guadagna un milione di euro per salvare tua sorella. Estrai oro e vendi gioielli. In video il cliente sembra normale. Perché ti guarda ancora quando sei alle sue spalle?",
     meta:"Giocatore singolo",free:"Gratis nel browser e su Windows",language:"Lingua",
@@ -64,7 +64,7 @@ export const lang = {
       ["Come inizio?","Scegli “Gioca nel browser” su un PC con WebGL 2, mouse e tastiera. Per la versione Windows, scarica lo ZIP, fai clic destro e scegli Estrai tutto. Apri Nightgold.exe e lascia Nightgold.pass nella stessa cartella. Conferma nel browser del download e poi gioca offline."],
       ["Dove trovo l’oro?","Segui il cartello GOLD MINE. Premi F per la torcia e G per posarla. Prendi il piccone e tieni premuto E vicino al minerale. Torna in negozio, fondilo e monta i gioielli al banco."],
       ["Come vendo un gioiello?","Pesa il gioiello, esponilo con un prezzo e gira il cartello su OPEN. Premi C per le telecamere. Prima di usare lo scanner, osserva il cliente anche da dietro. Premi E alla cassa per scansionare il gioiello, poi dai il resto o digita l’importo della carta."],
-      ["Cosa cambia nella 0.5?","Arrivano 20 clienti con abiti e battute originali, tra cui Tim Pixel con le cuffie e Raven con la frangia viola. Ognuno dei 64 clienti può essere umano o un mostro. Ci sono otto nuovi indizi visibili da dietro. Prima di usare lo scanner, osserva nuca e schiena per due o tre secondi."],
+      ["Cosa cambia nella 0.5.3?","Quattro clienti rari portano il totale a 68. Vico lascia la mancia se il conto è esatto. Prima di usare lo scanner, tieni premuto il tasto destro per osservare volti e mani. Nelle notti di tempesta guarda anche la vetrina. In fondo alla miniera puoi trovare diamanti neri."],
       ["Posso condividere il gioco?","Condividi questa pagina. Ogni PC richiede un download gratuito separato. Ogni copia si lega a un PC. Se necessario, copia il link dal gioco nel browser del download."],
       ["Quali dati vengono salvati?","Il browser conserva un valore casuale. Il servizio registra la sua impronta, un ID del download, la data di emissione e all’attivazione un’impronta del dispositivo specifica per il download con il codice. L’identificatore originale rimane sul PC. Nessun account necessario."]
     ],

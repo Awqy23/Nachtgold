@@ -1,14 +1,14 @@
-# NACHTGOLD · Hinter dir
+# NACHTGOLD · Sturmnacht
 
 Tannbruch, 2003. Baue Erz ab, fertige Schmuck an und finde heraus, wer nachts vor deiner Kassa steht.
 
 [Direkt im Browser spielen](https://nightgold-tannbruch.officialaway.chatgpt.site/play.html) · [Windows-Download, Trailer und Spielbilder](https://nightgold-tannbruch.officialaway.chatgpt.site/)
 
-## Version 0.5.2
+## Version 0.5.3
 
 © 2026 Diamond Productions. Gameplay-Videos und Streams sind willkommen. Für die Weitergabe bitte die offizielle Website verlinken. Die veröffentlichten Prüfsummen beziehen sich auf die entpackte EXE und die Webdateien.
 
-In der neuen Schicht begegnest du 20 zusätzlichen Gästen, darunter Tim Pixel und Raven. Alle 64 Figuren können Kunden oder Monster sein. Geh vor dem Scannen hinter den Gast und beobachte Nacken und Rücken für zwei bis drei Sekunden. Es gibt acht neue Reaktionen. C öffnet die Kameras, die rechte Maustaste zoomt.
+Vier seltene Gäste erweitern die Besetzung auf 68 Figuren. Vico gibt bei korrekter Abrechnung Trinkgeld. Mit der rechten Maustaste kannst du vor dem Scannen die Gesichter und Hände genauer betrachten. Achte während der Gewitter auch auf das Schaufenster. Tief in der Mine gibt es schwarze Diamanten. Du verarbeitest sie wie alle anderen Edelsteine. Die Schichten und Spielstände aus 0.5.2 bleiben erhalten.
 
 ## Spielen
 
@@ -16,7 +16,7 @@ Die Webversion läuft mit WebGL 2, Maus und Tastatur. Der Spielstand gehört zum
 
 ## Dieses Repository
 
-Hier liegt der Webcode zur Version 0.5.2. Die öffentliche Seite läuft mit einem Worker und einer D1-Datenbank für die einmalige Freischaltung. Die Spielmedien, die Windows-Dateien, der private Signierschlüssel und das Godot-Projekt werden getrennt verwaltet.
+Hier liegt der Webcode zur Version 0.5.3. Die öffentliche Seite läuft mit einem Worker und einer D1-Datenbank für die einmalige Freischaltung. Die Spielmedien, die Windows-Dateien, der private Signierschlüssel und das Godot-Projekt werden getrennt verwaltet.
 
 Für die Weitergabe in Discord bitte den Link zur Downloadseite verwenden.
 
