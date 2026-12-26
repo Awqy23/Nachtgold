@@ -1,18 +1,20 @@
 export const lang = {
   de: {
-    brand:"NACHTGOLD", episode:"Sturmnacht", gallery:"Spielbilder", help:"Spielhilfe",
+    brand:"NACHTGOLD", episode:"Doppelschicht", gallery:"Spielbilder", help:"Spielhilfe",
     trailer:"Trailer ansehen", share:"Link teilen", copied:"Kopiert", download:"Kostenlos laden",
-    lead:"Verdiene eine Million Euro, um deine Schwester zu retten. Schürfe Gold und verkaufe Schmuck. Die Kamera zeigt einen normalen Kunden. Warum schaut er dich noch an, wenn du hinter ihm stehst?",
-    meta:"Einzelspieler", free:"Gratis im Browser und für Windows", language:"Sprache",
+    lead:"Spiele allein oder zu zweit. Einer schürft Gold, der andere verkauft Schmuck. Ihr braucht eine Million Euro für eure Schwester. Und der Kunde an Kassa 2 hat gerade zum dritten Mal geblinzelt. Mit dem Auge auf seinem Rücken.",
+    meta:"Solo + Online-Koop", free:"Gratis im Browser und für Windows", language:"Sprache",
     all:"Alle 8 Bilder", less:"Weniger Bilder", close:"Schließen", freeText:"Kostenlos · Windows 64-Bit",
     shots:["Tim Pixel, Raven und Vera an der Kassa","Mit der Fackel unter Tage","Der Blick durch Kamera 02","Eine voll ausgebaute Filiale","Eine Uhr zusammensetzen","Schmuck an der Kassa scannen","Vitrinen im Baumodus drehen","Ein Auge zwischen den Schulterblättern"],
     start:"Deine erste Schicht", helpText:"Für die Behandlung deiner Schwester brauchst du Geld. In der alten Goldmine findest du den Rohstoff für deine ersten Ringe.",
     faq:[
+      ["Wie spielen wir zu zweit?", "Öffne Online-Koop und erstelle einen Raum. Gib die acht Ziffern privat weiter. P2 tippt sie im selben Menü ein. P1 kann den Raumcode in der Pause anzeigen. Beide brauchen Version 0.6.0 und eine Internetverbindung."],
+      ["Wie funktionieren Geld und Kassa 2?", "Ihr teilt Geld, Erz und Schmuck. Essen, Wasser und Munition hat jeder für sich. Kauft am Laptop unter Ausbau die zweite Kassa für 200 € und stellt zwei Stücke aus. Dreht das Schild auf OPEN. P1 kassiert links, P2 rechts. P1 richtet den Laden ein und speichert den Koop-Fortschritt separat auf diesem Gerät."],
+      ["Was passiert, wenn ich den Raum verlasse?", "P1 beendet die gemeinsame Schicht für beide. Beim Fortsetzen gibt es einen neuen Code. Der Dienst verarbeitet zufällige Raumkennungen, Positionen, Aktionen, Vorräte und den Ladenstand. Inaktive Räume verfallen nach 90 Sekunden und werden beim Erstellen weiterer Räume aufgeräumt."],
       ["Darf ich Nachtgold streamen und teilen?", "Ja. Streams, Videos und Clips deines eigenen Gameplays sind willkommen, auch mit Monetarisierung. Teile für das Spiel den Link zur offiziellen Seite. Das erneute Hochladen, Weiterverkaufen oder Veröffentlichen des Spiels oder einzelner Spielinhalte ist ohne Erlaubnis untersagt, soweit gesetzlich zulässig. Rechte und Lizenzen Dritter bleiben unberührt."],
       ["Wie starte ich das Spiel?","Mit „Im Browser spielen“ startest du direkt auf einem PC mit WebGL 2, Maus und Tastatur. Für die Windows-Version lade das ZIP herunter. Wähle per Rechtsklick „Alle extrahieren“ und öffne Nightgold.exe im entpackten Ordner. Nightgold.pass muss danebenliegen. Bestätige den ersten Start im Browser des Downloads. Danach kannst du offline spielen."],
       ["Wie komme ich an mein erstes Gold?","Folge draußen dem Schild GOLD MINE. Mit F nimmst du die Fackel und mit G stellst du sie ab. Wähle die Spitzhacke und halte E am Erz. Zurück im Laden schmilzt du das Erz und setzt an der Werkbank den Schmuck zusammen."],
       ["Was mache ich an der Kassa?","Lege gewogenen Schmuck samt Preis in die Vitrine und drehe das Schild an der Tür auf OPEN. C öffnet die Kameras. Geh vor dem Scannen auch hinter den Gast und beobachte ihn kurz. Einmal E an der Kassa scannt das gewünschte Stück. Gib Rückgeld oder bestätige die Kartenzahlung."],
-      ["Was ist neu in 0.5.3?","Vier seltene Gäste erweitern die Besetzung auf 68. Vico gibt bei korrekter Abrechnung Trinkgeld. Beobachte Gesichter und Hände vor dem Scannen ein paar Sekunden mit der rechten Maustaste. Bei Gewitter lohnt sich auch ein Blick zum Schaufenster. Tief in der Mine kannst du schwarze Diamanten finden."],
       ["Kann ich das Spiel weitergeben?","Teile den Link zu dieser Seite. Jeder PC bekommt seinen eigenen kostenlosen Download. Eine aktivierte Kopie ist an diesen PC gebunden. Falls dein Standardbrowser abweicht, kopiere den Link aus dem Spiel in den Browser des Downloads."],
       ["Was wird bei der Aktivierung gespeichert?","Der Browser speichert lokal einen Zufallswert. Der Dienst speichert dessen Prüfsumme, eine Download-Kennung, den Ausgabezeitpunkt und beim Aktivieren einen pro Download erzeugten Geräteprüfwert mit Freischaltcode. Die ursprüngliche Gerätekennung bleibt auf deinem PC. Zum Spielen ist kein Konto nötig."]
     ],
@@ -26,19 +28,21 @@ export const lang = {
     used:"Dieser Download gehört schon zu einem anderen PC. Lade das Spiel auf diesem PC erneut kostenlos herunter.",error:"Die Freischaltung ist gerade nicht erreichbar. Bitte versuche es erneut."
   },
   en: {
-    brand:"NIGHTGOLD", episode:"Storm Night", gallery:"Screenshots", help:"How to play",
+    brand:"NIGHTGOLD", episode:"Double shift", gallery:"Screenshots", help:"How to play",
     trailer:"Watch trailer", share:"Share link", copied:"Copied", download:"Download free",
-    lead:"Earn a million euros to save your sister. Mine gold and sell jewellery. Your customer looks normal on camera. So why is he still looking at you when you stand behind him?",
-    meta:"Single player", free:"Free in your browser and on Windows", language:"Language",
+    lead:"Play solo or as a duo. One mines gold, the other sells jewellery. You need a million euros to save your sister. The customer at register two just blinked again. With the eye on his back.",
+    meta:"Solo + online co-op", free:"Free in your browser and on Windows", language:"Language",
     all:"All 8 images", less:"Show less", close:"Close", freeText:"Free · Windows 64-bit",
     shots:["Tim Pixel, Raven and Vera at the till","Torchlight underground","A look through camera 02","A fully renovated shop","Assembling a watch","Scanning jewellery at the till","Rotating a display in build mode","An eye between the shoulder blades"],
     start:"Your first shift", helpText:"Your sister needs treatment. Start with a torch, a pickaxe and a trip down to the old mine. You’ll find everything you need to make your first rings.",
     faq:[
+      ["How do we play together?", "Open Online co-op and create a room. Send the eight digits privately. P2 types them in the same menu. P1 can reveal the code in the pause menu. Both players need version 0.6.0 and an internet connection."],
+      ["How do we share the shop?", "Cash, ore and jewellery belong to both of you. Food, water and ammo are personal. Buy register 2 for €200 in Laptop › Upgrades, display two pieces and flip the sign to OPEN. P1 takes the left till and P2 takes the right. P1 manages the layout and keeps a separate local co-op save."],
+      ["What happens when I leave?", "When P1 leaves, the room closes for both players. Resuming creates a fresh code. The service processes random room keys, positions, actions, supplies and shop data. Inactive rooms expire after 90 seconds and are cleared as new rooms are created."],
       ["Can I stream and share Nightgold?", "Yes. You can stream, post and monetize your own gameplay videos and clips. Share the official site link for the game. Do not reupload, resell or publish the game or its individual assets without permission, except as permitted by law. Third-party rights and licences remain in effect."],
       ["How do I start?","Select “Play in browser” on a computer with WebGL 2, a mouse and keyboard. For the Windows version, download the ZIP. Right-click the ZIP, select Extract All and open Nightgold.exe in the extracted folder. Keep Nightgold.pass next to it. Confirm the first launch in your download browser. You can then play offline."],
       ["How do I find gold?","Follow the GOLD MINE sign. Press F for your torch and G to place it. Equip your pickaxe and hold E at a vein. Back in the shop, smelt the ore and assemble your jewellery at the workbench."],
       ["How do I make a sale?","Weigh your piece, put it on display, set a price and flip the sign to OPEN. Press C for cameras. Before scanning, step behind the customer and watch for a moment. Press E at the till to scan the requested piece, then give change or enter the card amount."],
-      ["What’s new in 0.5.3?","Four rare visitors bring the cast to 68. Vico tips when you get the bill right. Hold the right mouse button to study faces and hands for a few seconds before you scan. Watch the shop window on stormy nights. Black diamonds can turn up deep in the mine."],
       ["Can I share the game?","Share this page. Each PC needs its own free download. A copy is tied to one PC. If your default browser is different, copy the link from the game into your download browser."],
       ["What does activation store?","Your browser keeps a random value locally. The service stores its hash, a download ID, the time of issue and, upon activation, a per-download device hash and activation code. The original device identifier stays on your PC. No account needed."]
     ],
@@ -52,19 +56,21 @@ export const lang = {
     used:"This download belongs to another PC. Get a fresh free download on this PC.",error:"Activation is unavailable right now. Please try again."
   },
   it: {
-    brand:"ORO NOTTURNO",episode:"Notte di tempesta",gallery:"Immagini",help:"Guida",
+    brand:"ORO NOTTURNO",episode:"Doppio turno",gallery:"Immagini",help:"Guida",
     trailer:"Guarda il trailer",share:"Condividi",copied:"Copiato",download:"Scarica gratis",
-    lead:"Guadagna un milione di euro per salvare tua sorella. Estrai oro e vendi gioielli. In video il cliente sembra normale. Perché ti guarda ancora quando sei alle sue spalle?",
-    meta:"Giocatore singolo",free:"Gratis nel browser e su Windows",language:"Lingua",
+    lead:"Gioca da solo o in coppia. Uno scava nella miniera e l’altro vende gioielli. Vi serve un milione di euro per salvare vostra sorella. Il cliente alla seconda cassa ha appena chiuso un occhio. Quello sulla schiena.",
+    meta:"Solo + co-op online",free:"Gratis nel browser e su Windows",language:"Lingua",
     all:"Tutte le 8 immagini",less:"Mostra meno",close:"Chiudi",freeText:"Gratis · Windows 64 bit",
     shots:["Tim Pixel, Raven e Vera alla cassa","Con la torcia nella miniera","La telecamera 02","Il negozio rinnovato","Il montaggio di un orologio","Lo scanner alla cassa","Ruotare una vetrina","Un occhio tra le scapole"],
     start:"Il tuo primo turno",helpText:"Tua sorella ha bisogno di cure. Prendi una torcia e un piccone e scendi nella vecchia miniera per trovare i materiali per i tuoi primi anelli.",
     faq:[
+      ["Come si gioca in due?", "Apri Co-op online e crea una stanza. Invia le otto cifre in privato. P2 le digita nello stesso menu. P1 può mostrare il codice dal menu di pausa. Servono la versione 0.6.0 e una connessione internet per entrambi."],
+      ["Come si divide il lavoro?", "Soldi, minerali e gioielli sono in comune. Cibo, acqua e munizioni sono personali. Acquistate la seconda cassa per 200 € sul portatile in Migliorie, esponete due pezzi e girate il cartello su OPEN. P1 lavora a sinistra e P2 a destra. P1 arreda il negozio e salva i progressi della coppia sul proprio dispositivo."],
+      ["Cosa succede se esco?", "Quando P1 esce, la stanza si chiude per entrambi. Alla ripresa viene creato un nuovo codice. Il servizio elabora codici casuali, posizioni, azioni, scorte e dati del negozio. Le stanze inattive scadono dopo 90 secondi e vengono eliminate alla creazione di nuove stanze."],
       ["Posso trasmettere e condividere Oro Notturno?", "Sì. Puoi trasmettere, pubblicare e monetizzare video e clip delle tue partite. Per condividere il gioco usa il link al sito ufficiale. Salvo quanto consentito dalla legge, non puoi ricaricare, rivendere o pubblicare il gioco o i suoi singoli contenuti senza permesso. Restano validi i diritti e le licenze di terzi."],
       ["Come inizio?","Scegli “Gioca nel browser” su un PC con WebGL 2, mouse e tastiera. Per la versione Windows, scarica lo ZIP, fai clic destro e scegli Estrai tutto. Apri Nightgold.exe e lascia Nightgold.pass nella stessa cartella. Conferma nel browser del download e poi gioca offline."],
       ["Dove trovo l’oro?","Segui il cartello GOLD MINE. Premi F per la torcia e G per posarla. Prendi il piccone e tieni premuto E vicino al minerale. Torna in negozio, fondilo e monta i gioielli al banco."],
       ["Come vendo un gioiello?","Pesa il gioiello, esponilo con un prezzo e gira il cartello su OPEN. Premi C per le telecamere. Prima di usare lo scanner, osserva il cliente anche da dietro. Premi E alla cassa per scansionare il gioiello, poi dai il resto o digita l’importo della carta."],
-      ["Cosa cambia nella 0.5.3?","Quattro clienti rari portano il totale a 68. Vico lascia la mancia se il conto è esatto. Prima di usare lo scanner, tieni premuto il tasto destro per osservare volti e mani. Nelle notti di tempesta guarda anche la vetrina. In fondo alla miniera puoi trovare diamanti neri."],
       ["Posso condividere il gioco?","Condividi questa pagina. Ogni PC richiede un download gratuito separato. Ogni copia si lega a un PC. Se necessario, copia il link dal gioco nel browser del download."],
       ["Quali dati vengono salvati?","Il browser conserva un valore casuale. Il servizio registra la sua impronta, un ID del download, la data di emissione e all’attivazione un’impronta del dispositivo specifica per il download con il codice. L’identificatore originale rimane sul PC. Nessun account necessario."]
     ],
